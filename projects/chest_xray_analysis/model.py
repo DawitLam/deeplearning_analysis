@@ -1,5 +1,11 @@
 """
 Model architecture for Chest X-Ray Pneumonia Detection
+
+This implementation is based on standard deep learning architectures:
+- ResNet: He, K., Zhang, X., Ren, S., & Sun, J. (2016). Deep residual learning for image recognition. CVPR.
+- Transfer Learning: Standard PyTorch torchvision implementation with custom modifications
+
+All code written from scratch for educational purposes.
 """
 
 import torch

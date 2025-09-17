@@ -157,6 +157,42 @@ This repository demonstrates:
 
 This is an educational analysis repository. Feedback and suggestions are welcome through issues.
 
+## Academic Integrity & Attribution
+
+### Original Work Statement
+This portfolio contains **original implementations** developed specifically for educational and portfolio purposes. All code is written from scratch with proper understanding of the algorithms and no copying of existing implementations.
+
+### Research-Based Implementations
+The following are **standard, well-documented algorithms** implemented from research papers:
+
+- **ResNet Architecture**: He, K., Zhang, X., Ren, S., & Sun, J. (2016). Deep residual learning for image recognition. CVPR.
+- **U-Net Architecture**: Ronneberger, O., Fischer, P., & Brox, T. (2015). U-net: Convolutional networks for biomedical image segmentation. MICCAI.
+- **Transfer Learning**: Standard PyTorch torchvision models with custom modifications
+- **Data Augmentation**: Common medical imaging preprocessing techniques
+
+### What Makes This Original
+- ✅ **Custom Dataset Classes**: Written from scratch for medical data handling
+- ✅ **Medical-Specific Preprocessing**: Adapted for chest X-rays, MRI, and retinal images
+- ✅ **Project Structure**: Original organization and workflow design
+- ✅ **Cloud Integration**: Custom Colab/Kaggle notebook implementations
+- ✅ **Documentation**: Original educational content and analysis
+- ✅ **Configuration Management**: Custom config files for each project
+
+### Proper Attribution
+All research papers and original works are properly cited:
+- Research papers referenced in project documentation
+- Standard algorithms clearly attributed to original authors
+- No commercial use without proper licensing from original authors
+- Educational and portfolio use permitted under fair use
+
+### Educational Value Demonstrated
+This portfolio shows:
+- Deep understanding of deep learning concepts
+- Ability to implement research papers correctly
+- Medical domain knowledge application
+- Cloud-based development and deployment skills
+- Proper academic documentation and presentation
+
 ## License
 
 This project is licensed under the MIT License - see the LICENSE file for details.

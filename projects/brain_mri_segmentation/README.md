@@ -3,6 +3,19 @@
 ## Project Overview
 This project implements a deep learning model for brain tumor segmentation in MRI scans using PyTorch. The model uses a U-Net architecture with ResNet backbone for precise tumor boundary detection and classification.
 
+## Academic Attribution
+
+### Research Papers
+- **U-Net Architecture**: Ronneberger, O., Fischer, P., & Brox, T. (2015). U-net: Convolutional networks for biomedical image segmentation. MICCAI.
+- **ResNet Backbone**: He, K., Zhang, X., Ren, S., & Sun, J. (2016). Deep residual learning for image recognition. CVPR.
+- **BraTS Dataset**: Menze, B. H., Jakab, A., Bauer, S., Kalpathy-Cramer, J., Farahani, K., Kirby, J., ... & Reyes, M. (2014). The multimodal brain tumor image segmentation benchmark (BRATS). IEEE TMI.
+
+### Implementation Notes
+- **Original Code**: All implementations written from scratch
+- **Standard Algorithms**: Based on published research papers
+- **Educational Purpose**: Demonstrates understanding of medical image segmentation
+- **No Commercial Use**: Intended for learning and portfolio demonstration only
+
 ## Dataset Information
 - **Source**: BraTS (Brain Tumor Segmentation) Challenge Dataset
 - **Size**: 3,929 multi-modal MRI scans
