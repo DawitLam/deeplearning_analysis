@@ -1,0 +1,87 @@
+# Medical Deep Learning Analysis - Git Ignore
+
+# Data and Models (Never commit to repository)
+*.nii.gz
+*.dcm
+*.dicom
+*.jpg
+*.jpeg
+*.png
+*.tiff
+*.tif
+*.npy
+*.npz
+*.h5
+*.hdf5
+*.pkl
+*.pickle
+*.pth
+*.pt
+*.onnx
+*.zip
+*.tar.gz
+*.rar
+
+# Dataset directories
+data/
+datasets/
+chest_xray/
+brats/
+aptos/
+nih/
+kaggle/
+input/
+output/
+results/
+models/pretrained/*.pth
+models/pretrained/*.pt
+
+# Temporary files
+*.tmp
+*.temp
+*~
+.cache/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Logs
+*.log
+logs/
+tensorboard/
+
+# Cloud platform files
+kaggle.json
+.colab/
+drive/
+
+# Temporary cloud storage
+/content/
+tmp/
+temp/
